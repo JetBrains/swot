@@ -1550,3 +1550,5 @@ teams.uni-sopron.hu
 alum.kfupm.edu.sa
 dlevh.com
 alumni.sysu.edu.cn
+itc.hu.edu.jo
+ylmass.edu.hk
