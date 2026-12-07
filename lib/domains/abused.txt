@@ -2283,3 +2283,4 @@ alliance.edu.in
 eui.edu.eg
 unlam.edu.ar
 mahidol.ac.th
+raritanval.edu
