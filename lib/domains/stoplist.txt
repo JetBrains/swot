@@ -1562,3 +1562,4 @@ alumni.bac.edu
 sfus.me
 alumni.uwosh.edu
 alumni.sabanciuniv.edu
+stu.ipa.edu.sa
