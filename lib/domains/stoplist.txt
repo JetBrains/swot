@@ -1560,3 +1560,5 @@ yongmoon.sen.hs.kr
 isinfo.mg
 alumni.bac.edu
 sfus.me
+alumni.uwosh.edu
+alumni.sabanciuniv.edu
