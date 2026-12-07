@@ -1563,3 +1563,4 @@ sfus.me
 alumni.uwosh.edu
 alumni.sabanciuniv.edu
 stu.ipa.edu.sa
+mail.lagh-univ.dz
