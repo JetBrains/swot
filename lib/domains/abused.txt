@@ -316,7 +316,6 @@ nmjc.edu
 noc.edu
 northampton.edu
 northshore.edu
-np.edu
 npi.edu
 nwacc.edu
 nwosu.edu
