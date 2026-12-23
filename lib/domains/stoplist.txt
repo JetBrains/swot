@@ -949,7 +949,6 @@ stu.howardcollege.edu
 stu.huel.edu.cn
 stu.hunau.edu.cn
 stu.intech-sud.fr
-stu.jhun.edu.cn
 stu.lyceegalilee.fr
 stu.maol.fr
 stu.mdit.edu.cn
